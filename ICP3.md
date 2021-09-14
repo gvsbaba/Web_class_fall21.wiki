@@ -2,11 +2,26 @@
 
 A brief description of my work with bootstrap and JavaScript can be found on this wiki page. The first task was to create a webpage with the bootstrap framework and a responsive web design using grid-view, and the second task was to write a rock paper scissors game using JavaScript and HTML.
 
-1.
+1. Rock Papers Scissors Game:
 
+This task is done using HTML and JavaScript. Below are the screenshots of the game output with basic UI and code snippets.
 
+## Output:
 
+![](https://github.com/gvsbaba/Work-Demo/blob/main/ICP3/Documents/Screenshots/rps_output.JPG)
 
+## HTML:
+
+![](https://github.com/gvsbaba/Work-Demo/blob/main/ICP3/Documents/Screenshots/rps_html.JPG)
+
+Java Script:
+
+![](https://github.com/gvsbaba/Work-Demo/blob/main/ICP3/Documents/Screenshots/rps_js.JPG)
+
+By Using the java script we can designed the game by using three categories:
+1. Getting the data from User
+2. Playing the Game
+3. Decision of the Game.
 
 2. Web design Task(RWD):
 
