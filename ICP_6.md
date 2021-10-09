@@ -20,5 +20,44 @@ This is the final version of the webpage, and it was created in HTML using the c
 
 Homepage:
 
+![](https://github.com/gvsbaba/Web_class_fall21/blob/main/ICP6/Documentation/output_homepg.JPG)
+
+The below images shows the favourite recipe places and suggested some sites to make the same things.
+
+![](https://github.com/gvsbaba/Web_class_fall21/blob/main/ICP6/Documentation/search_recipe.JPG)
+
+Four square API:
+
+The Foursquare Places API gives users access to a variety of location-based experiences, including information about venues, users, photographs, and check-ins. The API provides geo-tagging, real-time access to places, and Snap-to-Place, which assigns people to specified locations. Developers may also use Foursquare to create audience subgroups for analysis and evaluation. The desired answer format is JSON.
+
+Edamam API:
+
+The Edamam B2B API may be used by submitting HTTPS queries to the following URLs. The base URL is https://api.edamam.com, and the complete URL is obtained by adding the request's path to it, for example, https://api.edamam.com/api/recipes/v2.
+
+You can use our Recipe Search API to search through millions of web recipes and integrate the results into your mobile or web apps and also Edamam servers support gzip compression for regular HTTP. Compression reduces the size of the answer, allowing for faster data transport.
+
+Angular JSON:
+
+The data that renders into the template is handled by components. Having external services to call on can make this job easier. Encapsulating unnecessary is also much easier to keep up with. We can easily mention about this code using the some Use cases and Injectors as mentioned.
+
+Console logs and API Requests are the two things common across most applications. Having services to handle these operations will reduce component complexity.
+
+Code snippets:
+
+## Angular JSON:
+
+![](https://github.com/gvsbaba/Web_class_fall21/blob/main/ICP6/Documentation/angular_json_file.JPG)
+
+## search recipie:
+
+Below is the component.specs.ts file and component.ts file:
+
+![](https://github.com/gvsbaba/Web_class_fall21/blob/main/ICP6/Documentation/search_recipe_comp_spec_ts.JPG)
+
+![](https://github.com/gvsbaba/Web_class_fall21/blob/main/ICP6/Documentation/search_recipe_comp_ts.JPG)
+
+Application snippet:
+
+![](https://github.com/gvsbaba/Web_class_fall21/blob/main/ICP6/Documentation/app_comp_css.JPG)
 
 
